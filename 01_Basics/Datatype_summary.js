@@ -28,3 +28,22 @@ let obj = {
 const sum = function(){
     console.log(4 + 5);
 }
+
+//==========Memory===========
+
+//1:stack memory(primitive)  2:Heap memory(non-primitive)
+
+let user="Divyss"
+let anotherUser=user
+
+anotherUser="Tiya"
+console.log(user)
+console.log(anotherUser)
+
+const tree={
+    type:"long",
+    count:5,
+}
+
+tree.type="Short" //here object can be change means pass the oringinal value or reference
+console.log(tree) //therefore heap memory is changeable and stack not
